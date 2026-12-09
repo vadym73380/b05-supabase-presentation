@@ -94,7 +94,7 @@ PATCH  /rest/v1/tasks?id=eq.1  {"completed": true}
 DELETE /rest/v1/tasks?id=eq.1
 ```
 
-No secrets are stored in this repository or in the demo repositories – only the public Supabase URL and publishable key.
+
 
 ## References
 
@@ -108,4 +108,4 @@ No secrets are stored in this repository or in the demo repositories – only th
 - MDN – CORS: https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS
 - GitHub Pages documentation: https://docs.github.com/en/pages
 
-AI tools were used to help prepare slides, speaker notes and code. All technical statements were checked against the official documentation above, and the demo application was tested by the authors.
+
