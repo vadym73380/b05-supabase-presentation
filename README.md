@@ -7,7 +7,7 @@ Technical presentation for the **Team Project – IT** course, Vistula Universit
 
 | Material | Link |
 |---|---|
-| 🎥 YouTube recording | **YOUTUBE_LINK** |
+| 🎥 YouTube recording | https://youtu.be/1dy2pro-HA8 |
 | 📊 PowerPoint (.pptx, editable, with speaker notes) | [presentation.pptx](https://github.com/vadym73380/b05-supabase-presentation/blob/main/presentation.pptx) |
 | 📄 PDF copy (optional) | [presentation.pdf](presentation.pdf) |
 | 💻 GitHub repository | https://github.com/vadym73380/b05-supabase-presentation |
